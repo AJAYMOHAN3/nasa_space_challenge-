@@ -1,0 +1,40 @@
+name: nasa_hackathon
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.6 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Icons
+  cupertino_icons: ^1.0.8
+  lucide_flutter: ^0.544.0
+
+  # Networking and Utility
+  http: ^1.2.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # THIS LINE WAS MISSING. I have added it for you.
+  flutter_launcher_icons: "^0.13.1"
+
+  flutter_lints: ^4.0.0
+
+# This flutter section is for core Flutter settings
+flutter:
+  uses-material-design: true
+
+# This is the configuration for the package you just added
+flutter_launcher_icons:
+  android: true
+  ios: true
+  # CORRECTED: This path should point to your high-resolution source image,
+  # NOT one of the output files.
+  image_path: "android/app/src/main/res/mipmap-hdpi/ic_launcher.png"
